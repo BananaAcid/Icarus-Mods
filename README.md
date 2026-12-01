@@ -21,7 +21,7 @@ Restores the missing **ADV Tesla** talent-tree node for **SalJam_SuperTeslaCoil*
 Full description and installation notes: [SalJam_SuperTeslaCoil_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md)
 
 > [!IMPORTANT]
-> SalJam_SuperTeslaCoil_fix **REQUIRES** `SalJam_SuperTeslaCoil` (the original) to be merged *FIRST*
+> SalJam_SuperTeslaCoil_fix **REQUIRES** `SalJam_SuperTeslaCoil` (the original, which broke in week 243) to be merged *FIRST*
 
 ### What it changes
 
@@ -45,7 +45,7 @@ Keeps the ore **Diluters** from **SalJam_Workshop_Deployables** (by SalJam) from
 Full description and installation notes: [SalJam_Workshop_Deployables_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.readme.md)
 
 > [!IMPORTANT]
-> SalJam_Workshop_Deployables_fix **REQUIRES** `SalJam_Workshop_Deployables` (the original) to be merged *FIRST*
+> SalJam_Workshop_Deployables_fix **REQUIRES** `SalJam_Workshop_Deployables` (the original, which broke in week 243) to be merged *FIRST*
 
 ### What it changes
 
@@ -69,7 +69,7 @@ Keeps the **Speedy Advanced Alteration Bench** from **SalJam_Repair_Bench** (by 
 Full description and installation notes: [SalJam_Repair_Bench_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.readme.md)
 
 > [!IMPORTANT]
-> SalJam_Repair_Bench_fix **REQUIRES** `SalJam_Repair_Bench` (the original) to be merged *FIRST*
+> SalJam_Repair_Bench_fix **REQUIRES** `SalJam_Repair_Bench` (the original, which broke in week 243) to be merged *FIRST*
 
 ### What it changes
 
