@@ -18,6 +18,9 @@ Restores the missing **ADV Tesla** talent-tree node for **SalJam_SuperTeslaCoil*
 
 Full description and installation notes: [SalJam_SuperTeslaCoil_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md)
 
+> [!IMPORTANT]
+> SalJam_SuperTeslaCoil_fix **REQUIRES** `SalJam_SuperTeslaCoil` (the original) to be merged *FIRST*
+
 ### What it changes
 
 | Change | Table | Row |
