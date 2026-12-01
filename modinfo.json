@@ -4,42 +4,36 @@
       "name": "SalJam_SuperTeslaCoil_fix",
       "author": "BananaAcid",
       "version": "1.0",
-      "week": "All",
       "compatibility": "All",
       "description": "Restores the missing ADV Tesla talent tree node for SalJam_SuperTeslaCoil (one row above the vanilla Tesla Coil node) and makes that node the crafting requirement of the Super Tesla Coil. Apply AFTER SalJam_SuperTeslaCoil.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Tesla_Coil_ADV.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md",
       "files": {
-        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ",
-        "readme": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md"
+        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ"
       }
     },
     {
       "name": "SalJam_Workshop_Deployables_fix",
       "author": "BananaAcid",
       "version": "1.0",
-      "week": "All",
       "compatibility": "All",
       "description": "Crash fix for SalJam_Workshop_Deployables on current Icarus builds: both ore diluter deployables are repointed to SalJam's own BP_SalJam_DiluterOLD (its payload ships inside SalJam_Workshop_Deployables), replacing the diluter blueprints that still require the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Workshop_Deployables. Recipes, items, tiers and inventory are unchanged.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Deployables.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.readme.md",
       "files": {
-        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ",
-        "readme": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.readme.md"
+        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ"
       }
     },
     {
       "name": "SalJam_Repair_Bench_fix",
       "author": "BananaAcid",
       "version": "1.0",
-      "week": "All",
       "compatibility": "All",
       "description": "Crash fix for SalJam_Repair_Bench on current Icarus builds: the Speedy Advanced Alteration Bench deployable is repointed to the vanilla BP_AdvancedAlterationBench it already inherited from, replacing the blueprint that still requires the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Repair_Bench. Its recipe set, electronics cost and item are unchanged; the Time Repair Bench is untouched.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Repair_Bench_Time.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.readme.md",
       "files": {
-        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ",
-        "readme": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.readme.md"
+        "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ"
       }
     }
   ]
