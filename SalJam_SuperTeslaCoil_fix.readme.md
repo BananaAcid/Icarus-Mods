@@ -1,17 +1,19 @@
 # SalJam_SuperTeslaCoil_fix
 
-Restores the missing **ADV Tesla** talent-tree node for **SalJam_SuperTeslaCoil** and makes that node the crafting requirement of the Super Tesla Coil.
+Puts back the **ADV Tesla** talent-tree node that **SalJam_SuperTeslaCoil** removed, and makes that node the crafting requirement of the Super Tesla Coil.
 
 - Mod file: `SalJam_SuperTeslaCoil_fix.EXMODZ`
+- Version: `1.1`
 - Author: BananaAcid (fix only - the Super Tesla Coil mod is by **SalJam**)
 - Content week: `All`
-- Required base mod: **SalJam_SuperTeslaCoil** (by SalJam)
+- Required base mod: **SalJam_SuperTeslaCoil** (by SalJam); the EXMOD declares
+  `"dependencies": ["SalJam_SuperTeslaCoil"]`, so `imc` checks the merge order for you
 
-## What it fixes
+## What it changes
 
-`SalJam_SuperTeslaCoil` adds the Super Tesla Coil item, its deployable, its icon and a crafting recipe, but its shipped build contains **no talent-tree row**. As a result the "ADV Tesla" node is missing from the **T5 Manufacturer** tree, and the recipe was gated behind the vanilla *Tesla Coil* talent instead.
+`SalJam_SuperTeslaCoil` did **not** break. It adds the Super Tesla Coil item, its deployable, its icon and a crafting recipe, but its shipped build contains **no talent-tree row**: the advanced "ADV Tesla" node is missing from the **T5 Manufacturer** tree, and the recipe was gated behind the vanilla *Tesla Coil* talent instead.
 
-This fix adds the node back and re-gates the recipe behind it:
+This add-on puts the removed node back and re-gates the recipe behind it:
 
 | Change | Table | Row |
 | --- | --- | --- |
@@ -36,7 +38,9 @@ List the fix **after** the base mod (merge order = input order, later mods win p
 imc SalJam_SuperTeslaCoil SalJam_SuperTeslaCoil_fix --out <pack.pak> --deploy
 ```
 
-or use `--modlist` with the fix on the line **below** `SalJam_SuperTeslaCoil`.
+or use `--modlist` with the fix on the line **below** `SalJam_SuperTeslaCoil`. Because the fix declares
+its dependency, `imc` reports a `need reorder` error if the order is wrong; `--force-reorder` sorts it
+automatically.
 
 ## In-game result
 

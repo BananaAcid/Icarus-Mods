@@ -3,9 +3,11 @@
 Keeps **SalJam_Repair_Bench** (the Speedy Advanced Alteration Bench) from crashing the game/server on current Icarus builds.
 
 - Mod file: `SalJam_Repair_Bench_fix.EXMODZ`
+- Version: `1.1`
 - Author: BananaAcid (fix only - the mod itself is by **SalJam**)
 - Content week: `All`
-- Required base mod: **SalJam_Repair_Bench** (by SalJam)
+- Required base mod: **SalJam_Repair_Bench** (by SalJam); the EXMOD declares
+  `"dependencies": ["SalJam_Repair_Bench"]`, so `imc` checks the merge order for you
 - Apply **after** the base mod
 
 ## What it fixes
@@ -40,7 +42,9 @@ List the fix **after** the base mod (merge order = input order, later mods win p
 imc SalJam_Repair_Bench SalJam_Repair_Bench_fix --out <pack.pak> --deploy
 ```
 
-or put the fix on the line **below** the base mod in a `--modlist` file.
+or put the fix on the line **below** the base mod in a `--modlist` file. Because the fix declares its
+dependency, `imc` reports a `need reorder` error if the order is wrong; `--force-reorder` sorts it
+automatically.
 
 ## In-game result
 

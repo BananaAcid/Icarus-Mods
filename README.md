@@ -6,9 +6,9 @@ Some Icarus game mods and mod fixes by **BananaAcid**.
 
 | Mod | Version | Week | Requires | Download |
 | --- | --- | --- | --- | --- |
-| SalJam_SuperTeslaCoil_fix | 1.0 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
-| SalJam_Workshop_Deployables_fix | 1.0 | All | SalJam_Workshop_Deployables | [SalJam_Workshop_Deployables_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ) |
-| SalJam_Repair_Bench_fix | 1.0 | All | SalJam_Repair_Bench | [SalJam_Repair_Bench_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ) |
+| SalJam_SuperTeslaCoil_fix | 1.1 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
+| SalJam_Workshop_Deployables_fix | 1.1 | All | SalJam_Workshop_Deployables | [SalJam_Workshop_Deployables_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ) |
+| SalJam_Repair_Bench_fix | 1.1 | All | SalJam_Repair_Bench | [SalJam_Repair_Bench_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ) |
 
 Mod index for tools (IMM / icarus-mod-cli): [modinfo.json](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/modinfo.json)
 
@@ -16,12 +16,14 @@ Mod index for tools (IMM / icarus-mod-cli): [modinfo.json](https://raw.githubuse
 
 ## SalJam_SuperTeslaCoil_fix
 
-Restores the missing **ADV Tesla** talent-tree node for **SalJam_SuperTeslaCoil** (by SalJam) and makes that node the crafting requirement of the Super Tesla Coil.
+Restores the **ADV Tesla** talent-tree node that **SalJam_SuperTeslaCoil** (by SalJam) removed, and makes that node the crafting requirement of the Super Tesla Coil.
 
 Full description and installation notes: [SalJam_SuperTeslaCoil_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md)
 
 > [!IMPORTANT]
-> SalJam_SuperTeslaCoil_fix **REQUIRES** `SalJam_SuperTeslaCoil` (the original, which broke in week 243) to be merged *FIRST*
+> SalJam_SuperTeslaCoil_fix **REQUIRES** `SalJam_SuperTeslaCoil` (the original) to be merged *FIRST*.
+> The base mod did not break: it only removed the advanced Tesla Coil talent node, and this add-on
+> puts that node back.
 
 ### What it changes
 
