@@ -6,7 +6,7 @@ Some Icarus game mods and mod fixes by **BananaAcid**.
 
 | Mod | Version | Week | Requires | Download |
 | --- | --- | --- | --- | --- |
-| SalJam_SuperTeslaCoil_fix | 1.1 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
+| SalJam_SuperTeslaCoil_fix | 1.2 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
 | SalJam_Workshop_Deployables_fix | 1.1 | All | SalJam_Workshop_Deployables | [SalJam_Workshop_Deployables_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ) |
 | SalJam_Repair_Bench_fix | 1.1 | All | SalJam_Repair_Bench | [SalJam_Repair_Bench_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ) |
 
@@ -29,7 +29,7 @@ Full description and installation notes: [SalJam_SuperTeslaCoil_fix.readme.md](h
 
 | Change | Table | Row |
 | --- | --- | --- |
-| Adds the `Tesla_Coil_ADV` talent node in the **T5 Manufacturer** tree, one row above the vanilla `Tesla_Coil` node (X 7700 / Y 100), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
+| Adds the `Tesla_Coil_ADV` talent node in the **T5 Manufacturer** tree, one row above the vanilla `Tesla_Coil` node (X 7700 / Y 20), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
 | Switches the Super Tesla Coil recipe's `Requirement` from `Tesla_Coil` to `Tesla_Coil_ADV` | `D_ProcessorRecipes` | `Telsa_Coil_ADV` |
 
 ### Install

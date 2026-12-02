@@ -3,9 +3,9 @@
     {
       "name": "SalJam_SuperTeslaCoil_fix",
       "author": "BananaAcid",
-      "version": "1.1",
+      "version": "1.2",
       "compatibility": "All",
-      "description": "Not a bug fix: SalJam_SuperTeslaCoil did not break. Its shipped build only removed the ADV Tesla talent-tree node, so this add-on re-adds that node (one row above the vanilla Tesla Coil node) and makes it the crafting requirement of the Super Tesla Coil. Apply AFTER SalJam_SuperTeslaCoil.",
+      "description": "Not a bug fix: SalJam_SuperTeslaCoil did not break. Its shipped build only removed the ADV Tesla talent-tree node, so this add-on re-adds that node (one row above the vanilla Tesla Coil node, nudged up two text lines so its label clears the vanilla icon below) and makes it the crafting requirement of the Super Tesla Coil. Apply AFTER SalJam_SuperTeslaCoil.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Tesla_Coil_ADV.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.readme.md",
       "files": {

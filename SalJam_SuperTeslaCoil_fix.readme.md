@@ -3,7 +3,7 @@
 Puts back the **ADV Tesla** talent-tree node that **SalJam_SuperTeslaCoil** removed, and makes that node the crafting requirement of the Super Tesla Coil.
 
 - Mod file: `SalJam_SuperTeslaCoil_fix.EXMODZ`
-- Version: `1.1`
+- Version: `1.2`
 - Author: BananaAcid (fix only - the Super Tesla Coil mod is by **SalJam**)
 - Content week: `All`
 - Required base mod: **SalJam_SuperTeslaCoil** (by SalJam); the EXMOD declares
@@ -17,7 +17,7 @@ This add-on puts the removed node back and re-gates the recipe behind it:
 
 | Change | Table | Row |
 | --- | --- | --- |
-| Adds the `Tesla_Coil_ADV` talent node, one row above the vanilla `Tesla_Coil` node (T5 Manufacturer, X 7700 / Y 100), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
+| Adds the `Tesla_Coil_ADV` talent node, one row above the vanilla `Tesla_Coil` node (T5 Manufacturer, X 7700 / Y 20), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
 | Sets the Super Tesla Coil recipe's `Requirement` from `Tesla_Coil` to `Tesla_Coil_ADV` | `D_ProcessorRecipes` | `Telsa_Coil_ADV` |
 
 Nothing else is touched. The recipe's inputs, cost, output and the item/deployable payload stay exactly as SalJam shipped them.
@@ -51,5 +51,7 @@ automatically.
 ## Notes
 
 - The fix is a delta-only `.EXMODZ` (no payload assets); it does not replace any of SalJam's files.
+- The node sits at `Y 20` rather than `Y 100` so its two-line name label no longer overlaps the
+  vanilla *Tesla Coil* icon directly below it.
 - Both mods must be enabled together. Applying the fix without the base mod adds no item - the recipe row it patches does not exist there.
 - Week `All`: works on every content week.
