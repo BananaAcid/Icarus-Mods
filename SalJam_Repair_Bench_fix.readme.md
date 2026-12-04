@@ -1,11 +1,16 @@
 # SalJam_Repair_Bench_fix
 
-Keeps **SalJam_Repair_Bench** (the Speedy Advanced Alteration Bench) from crashing the game/server on current Icarus builds.
+> [!CAUTION]
+> **DEPRECATED - only for week 243 to week 260.** SalJam fixed the base mod upstream
+> (2026-12-03, week 261); update `SalJam_Repair_Bench` and remove this fix.
+> Resolved in [SalJam55/IcarusMods#4](https://github.com/SalJam55/IcarusMods/issues/4).
+
+Keeps **SalJam_Repair_Bench** (the Speedy Advanced Alteration Bench) from crashing the game/server on Icarus builds of weeks 243-260.
 
 - Mod file: `SalJam_Repair_Bench_fix.EXMODZ`
 - Version: `1.1`
 - Author: BananaAcid (fix only - the mod itself is by **SalJam**)
-- Content week: `All`
+- Content week: `All` (only needed for weeks 243-260)
 - Required base mod: **SalJam_Repair_Bench** (by SalJam); the EXMOD declares
   `"dependencies": ["SalJam_Repair_Bench"]`, so `imc` checks the merge order for you
 - Apply **after** the base mod

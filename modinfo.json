@@ -17,7 +17,7 @@
       "author": "BananaAcid",
       "version": "1.1",
       "compatibility": "All",
-      "description": "Crash fix for SalJam_Workshop_Deployables on current Icarus builds: both ore diluter deployables are repointed to SalJam's own BP_SalJam_DiluterOLD (its payload ships inside SalJam_Workshop_Deployables), replacing the diluter blueprints that still require the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Workshop_Deployables. Recipes, items, tiers and inventory are unchanged.",
+      "description": "DEPRECATED - only for week 243 to week 260. SalJam fixed the base mod upstream (2026-12-03, week 261), so update SalJam_Workshop_Deployables and remove this fix; resolved in https://github.com/SalJam55/IcarusMods/issues/4. Crash fix for SalJam_Workshop_Deployables on Icarus builds of weeks 243-260: both ore diluter deployables are repointed to SalJam's own BP_SalJam_DiluterOLD (its payload ships inside SalJam_Workshop_Deployables), replacing the diluter blueprints that still require the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Workshop_Deployables. Recipes, items, tiers and inventory are unchanged.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Deployables.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.readme.md",
       "files": {
@@ -29,7 +29,7 @@
       "author": "BananaAcid",
       "version": "1.1",
       "compatibility": "All",
-      "description": "Crash fix for SalJam_Repair_Bench on current Icarus builds: the Speedy Advanced Alteration Bench deployable is repointed to the vanilla BP_AdvancedAlterationBench it already inherited from, replacing the blueprint that still requires the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Repair_Bench. Its recipe set, electronics cost and item are unchanged; the Time Repair Bench is untouched.",
+      "description": "DEPRECATED - only for week 243 to week 260. SalJam fixed the base mod upstream (2026-12-03, week 261), so update SalJam_Repair_Bench and remove this fix; resolved in https://github.com/SalJam55/IcarusMods/issues/4. Crash fix for SalJam_Repair_Bench on Icarus builds of weeks 243-260: the Speedy Advanced Alteration Bench deployable is repointed to the vanilla BP_AdvancedAlterationBench it already inherited from, replacing the blueprint that still requires the removed BPC_Recipe_Proxy. Apply AFTER SalJam_Repair_Bench. Its recipe set, electronics cost and item are unchanged; the Time Repair Bench is untouched.",
       "imageURL": "https://raw.githubusercontent.com/SalJam55/IcarusMods/main/Icon_Repair_Bench_Time.png",
       "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.readme.md",
       "files": {
