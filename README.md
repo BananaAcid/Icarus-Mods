@@ -113,6 +113,9 @@ The fix is delta-only (no payload assets) and was only needed for content weeks 
 
 ## NoTechTreeRequirements
 
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** `NoTechTreeRequirements.patch.zip` is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools. Import it directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+
 Removes level and mission requirements from the Tech Tree (original mod by **blackleet**), so any technology can be unlocked immediately. Patches are CrystalFerrai patch-set files only (no baked data): `/RequiredLevel` -> `0` and `/RequiredFlags` -> `[]` on `D_Talents` (186 rows) and `/RequiredLevel` -> `0` on 4 `D_TalentArchetypes` rows. The old mod's tree-layout `/Position` moves and `/Description` edit are deliberately not shipped.
 
 Full description and installation notes: [NoTechTreeRequirements.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/NoTechTreeRequirements.readme.md)
@@ -130,6 +133,9 @@ Full description and installation notes: [NoTechTreeRequirements.readme.md](http
 2. Works on every content week (`All`); no other mods required.
 
 ## olympus_ore_overhaul (Lithium Uranium on Olympus)
+
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** `olympus_ore_overhaul.patch.zip` is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools. Import it directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
 
 Adds lithium, ruby and uranium to Olympus caves (original mod by **IMC/TangoSixNine**). Patch-set container only (no baked data): adds ore voxel entries to the Arctic, Desert and Conifer cave regions and repoints the existing `Metal_Dense` voxel's `/ResourceType/RowName` to `Uranium_Raw`; normal iron is untouched.
 
@@ -149,6 +155,9 @@ Full description and installation notes: [olympus_ore_overhaul.readme.md](https:
 
 ## SpeederAce_fix
 
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** `SpeederAce_fix.patch.zip` is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools. Import it directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+
 Doubles the default speed of the **Prototype Hoverframe Speeder** (original mod by **IMC, NenabyTesla, ZmallBang**, based on [Nexus mod 237](https://www.nexusmods.com/icarus/mods/237)). Patch-set container only (no baked data): sets `BaseMovementSpeed_+` to `500` on `Mount_SpeederBike` in `D_AIGrowth`.
 
 Full description and installation notes: [SpeederAce_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.readme.md)
@@ -165,6 +174,9 @@ Full description and installation notes: [SpeederAce_fix.readme.md](https://raw.
 2. Apply after any other mod that edits `Mount_SpeederBike`. Works on every content week (`All`).
 
 ## TrueProgression_LevelCap313
+
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** `TrueProgression_LevelCap313.patch.zip` is a `.patch.zip` patch-set container (table `.patch` + payload growth-curve assets), not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools. Import it directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
 
 Raises the level cap to 313 with continued XP scaling after 60, grants missed talent/solo points to characters already above the vanilla max, and raises mount/pet caps to 82 (original mod by **Deviol**). Patch-set container: one table `.patch` (no baked table data) plus the 8 cooked growth-curve asset pairs the base game does not ship.
 
