@@ -12,6 +12,7 @@ The newer `.patch.zip` entries are CrystalFerrai patch-set containers. They cont
 
 | Mod | Version | Week | Requires | Download |
 | --- | --- | --- | --- | --- |
+| Agents_Hidden_Things_fix | 1.0+1 | All | Agents_Hidden_Things, Extended_Wire_and_Pipe_Tool (apply after both) | [Agents_Hidden_Things_fix.patch.zip](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/Agents_Hidden_Things_fix.patch.zip) |
 | SalJam_SuperTeslaCoil_fix | 1.3 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
 | SalJam_Workshop_Deployables_fix | 1.1 | 243-260 (deprecated) | SalJam_Workshop_Deployables | [SalJam_Workshop_Deployables_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ) |
 | SalJam_Repair_Bench_fix | 1.1 | 243-260 (deprecated) | SalJam_Repair_Bench | [SalJam_Repair_Bench_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ) |
@@ -194,6 +195,34 @@ Full description and installation notes: [TrueProgression_LevelCap313.readme.md]
 
 1. In **CrystalFerrai's Mod Manager**, import/enable `TrueProgression_LevelCap313.patch.zip`; or with IMC extract it and pass the folder as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
 2. Works on every content week (`All`); no other mods required.
+
+## Agents_Hidden_Things_fix
+
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** `Agents_Hidden_Things_fix.patch.zip` is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools. Import it directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+
+Removes the two unfinished road-placement tools that ship with **Agent's Hidden Things** and **Extended Wire and Pipe Tool**: the **Road Kit recipe** and the **Path Creator Kit** (the Orbital Exchange item from Agent's Hidden Things). Both are unreliable in game - placed paths can lack a solid mesh and placed paths can suddenly stop being removable - so this add-on takes them out while leaving the rest of both mods unchanged (original mods by **AgentKush**).
+
+Full description and installation notes: [Agents_Hidden_Things_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/Agents_Hidden_Things_fix.readme.md)
+
+### What it changes
+
+| Change | Table | Row |
+| --- | --- | --- |
+| Removes the Road Kit crafting recipe (Machining Bench / Fabricator / Manufacturer) | `Crafting/D_ProcessorRecipes.json` | `Kit_Road` |
+| Removes the Path Creator Kit from the Orbital Exchange | `MetaWorkshop/D_WorkshopItems.json` | `Meta_Agent_Hidden_Settlement_Path_Placer` |
+| Removes the Path Creator Kit's talent-tree node | `Talents/D_Talents.json` | `Talent_Agent_Hidden_Settlement_Path_Placer` |
+| Removes the Path Creator Kit item row | `Items/D_ItemsStatic.json` | `Agent_Hidden_Settlement_Path_Placer` |
+| Removes the Path Creator Kit item template row | `Items/D_ItemTemplate.json` | `Agent_Hidden_Settlement_Path_Placer` |
+| Removes the Path Creator Kit consumable trait | `Traits/D_Consumable.json` | `Agent_Hidden_Settlement_Path_Placer` |
+| Removes the Path Creator Kit display name, icon and description | `Traits/D_Itemable.json` | `Item_Agent_Hidden_Settlement_Path_Placer` |
+
+### Install
+
+1. Install/enable **Agents_Hidden_Things** and **Extended_Wire_and_Pipe_Tool** first.
+2. Import/enable `Agents_Hidden_Things_fix.patch.zip` (CrystalFerrai's Mod Manager), or with IMC extract it and pass the folder as a mod operand.
+3. **Apply the fix AFTER Agents_Hidden_Things and Extended_Wire_and_Pipe_Tool** so its `remove` operations run last.
+4. Works on every content week (`All`); the `remove` operations are no-ops when the rows are absent.
 
 ## License
 

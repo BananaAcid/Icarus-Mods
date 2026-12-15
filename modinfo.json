@@ -1,6 +1,19 @@
 {
   "mods": [
     {
+      "name": "Agents_Hidden_Things_fix",
+      "author": "BananaAcid",
+      "version": "1.0+1",
+      "compatibility": "All",
+      "description": "Removes the two unfinished road-placement tools: the Road Kit recipe added by Extended_Wire_and_Pipe_Tool and the Path Creator Kit added by Agents_Hidden_Things (its Orbital Exchange listing, talent node and kit item). Both tools are unreliable in game: placed paths can lack a solid mesh and can suddenly stop being removable. Apply AFTER Agents_Hidden_Things and Extended_Wire_and_Pipe_Tool; nothing else from either mod is changed.",
+      "type": "patch",
+      "imageURL": "https://raw.githubusercontent.com/BananaAcid/icarus-mod-cli/refs/heads/main/ref/icon-256.png",
+      "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/Agents_Hidden_Things_fix.readme.md",
+      "files": {
+        "zip": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/Agents_Hidden_Things_fix.patch.zip"
+      }
+    },
+    {
       "name": "SalJam_SuperTeslaCoil_fix",
       "author": "BananaAcid",
       "version": "1.3",
