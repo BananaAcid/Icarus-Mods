@@ -3,7 +3,7 @@
 Puts back the **ADV Tesla** talent-tree node that **SalJam_SuperTeslaCoil** removed, and makes that node the crafting requirement of the Super Tesla Coil.
 
 - Mod file: `SalJam_SuperTeslaCoil_fix.EXMODZ`
-- Version: `1.2`
+- Version: `1.3`
 - Author: BananaAcid (fix only - the Super Tesla Coil mod is by **SalJam**)
 - Content week: `All`
 - Required base mod: **SalJam_SuperTeslaCoil** (by SalJam); the EXMOD declares
@@ -17,7 +17,7 @@ This add-on puts the removed node back and re-gates the recipe behind it:
 
 | Change | Table | Row |
 | --- | --- | --- |
-| Adds the `Tesla_Coil_ADV` talent node, one row above the vanilla `Tesla_Coil` node (T5 Manufacturer, X 7700 / Y 20), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
+| Adds the `Tesla_Coil_ADV` talent node, one row above the vanilla `Tesla_Coil` node (T5 Manufacturer, X 7900 / Y 100), requiring `Tesla_Coil` | `D_Talents` | `Tesla_Coil_ADV` |
 | Sets the Super Tesla Coil recipe's `Requirement` from `Tesla_Coil` to `Tesla_Coil_ADV` | `D_ProcessorRecipes` | `Telsa_Coil_ADV` |
 
 Nothing else is touched. The recipe's inputs, cost, output and the item/deployable payload stay exactly as SalJam shipped them.
@@ -44,14 +44,17 @@ automatically.
 
 ## In-game result
 
-- The **ADV Tesla** node appears in the **T5 Manufacturer** tree directly above the vanilla *Tesla Coil* node.
+- The **ADV Tesla** node appears in the **T5 Manufacturer** tree one row above the vanilla *Tesla Coil* node, in the gap between the *Tesla Coil* and *Advanced OEI* icons.
 - Learning it (it requires the vanilla *Tesla Coil* talent) makes the **Super Tesla Coil** recipe craftable at the Manufacturer.
 - The recipe keeps its original cost: 200000 mJ, 400 Copper Wire, 50 Plastics, 50 Electronics, 5 Powerbank, 60 Composites, 30 Ruby Shaped.
 
 ## Notes
 
 - The fix is a delta-only `.EXMODZ` (no payload assets); it does not replace any of SalJam's files.
-- The node sits at `Y 20` rather than `Y 100` so its two-line name label no longer overlaps the
-  vanilla *Tesla Coil* icon directly below it.
+- The node sits on the vanilla top row (`Y 100`, the same row as the other top-most T5 nodes) and is
+  shifted right to `X 7900`, halfway between the *Tesla Coil* (`X 7700`) and *Advanced OEI* (`X 8100`)
+  icons. That keeps the icon fully inside the tree instead of being clipped above the top edge, and the
+  two-line "ADV : SUPER TESLA COIL" label drops into the gap between those two icons instead of
+  covering the *Tesla Coil* icon below it.
 - Both mods must be enabled together. Applying the fix without the base mod adds no item - the recipe row it patches does not exist there.
 - Week `All`: works on every content week.
