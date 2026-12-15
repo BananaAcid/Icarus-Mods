@@ -35,6 +35,58 @@
       "files": {
         "exmodz": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ"
       }
+    },
+    {
+      "name": "NoTechTreeRequirements",
+      "author": "IMC/blackleet",
+      "version": "1.0+1",
+      "compatibility": "All",
+      "description": "Removes level and mission requirements from the Tech Tree, allowing you to unlock any technology immediately.",
+      "type": "patch",
+      "imageURL": "https://raw.githubusercontent.com/BananaAcid/icarus-mod-cli/refs/heads/main/ref/icon-256.png",
+      "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/NoTechTreeRequirements.readme.md",
+      "files": {
+        "zip": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/NoTechTreeRequirements.patch.zip"
+      }
+    },
+    {
+      "name": "olympus_ore_overhaul",
+      "author": "IMC/TangoSixNine",
+      "version": "1.1+1",
+      "compatibility": "All",
+      "description": "Adds lithium, ruby, and uranium to Olympus caves. Uranium uses the existing Metal_Dense voxel while normal iron remains unchanged.",
+      "type": "patch",
+      "imageURL": "https://raw.githubusercontent.com/BananaAcid/icarus-mod-cli/refs/heads/main/ref/icon-256.png",
+      "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/olympus_ore_overhaul.readme.md",
+      "files": {
+        "zip": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/olympus_ore_overhaul.patch.zip"
+      }
+    },
+    {
+      "name": "SpeederAce_fix",
+      "author": "IMC, NenabyTesla, ZmallBang",
+      "version": "1.01+1",
+      "compatibility": "All",
+      "description": "Doubles the default speed of the Prototype Hoverframe Speeder, based on https://www.nexusmods.com/icarus/mods/237",
+      "type": "patch",
+      "imageURL": "https://raw.githubusercontent.com/BananaAcid/icarus-mod-cli/refs/heads/main/ref/icon-256.png",
+      "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.readme.md",
+      "files": {
+        "zip": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.patch.zip"
+      }
+    },
+    {
+      "name": "TrueProgression_LevelCap313",
+      "author": "Deviol",
+      "version": "1.0+1",
+      "compatibility": "All",
+      "description": "Max out talent and solo points without making it too easy. Required XP continues scaling after 60. Grants missed points to characters already above vanilla max level.",
+      "type": "patch",
+      "imageURL": "https://raw.githubusercontent.com/BananaAcid/icarus-mod-cli/refs/heads/main/ref/icon-256.png",
+      "readmeURL": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/TrueProgression_LevelCap313.readme.md",
+      "files": {
+        "zip": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/TrueProgression_LevelCap313.patch.zip"
+      }
     }
   ]
 }

@@ -1,6 +1,8 @@
 # Icarus-Mods
 
-Some Icarus game mods and mod fixes by **BananaAcid**.
+Some Icarus game mods and mod fixes by **BananaAcid**. 
+
+The newer `.patch.zip` entries are CrystalFerrai patch-set containers (for **CrystalFerrai's Mod Manager** and **IMC / icarus-mod-cli** only). They contain no baked data and patch only what needs changing, so they keep working across game weeks without weekly updates.
 
 ## Available mods
 
@@ -9,6 +11,10 @@ Some Icarus game mods and mod fixes by **BananaAcid**.
 | SalJam_SuperTeslaCoil_fix | 1.2 | All | SalJam_SuperTeslaCoil | [SalJam_SuperTeslaCoil_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ) |
 | SalJam_Workshop_Deployables_fix | 1.1 | 243-260 (deprecated) | SalJam_Workshop_Deployables | [SalJam_Workshop_Deployables_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Workshop_Deployables_fix.EXMODZ) |
 | SalJam_Repair_Bench_fix | 1.1 | 243-260 (deprecated) | SalJam_Repair_Bench | [SalJam_Repair_Bench_fix.EXMODZ](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_Repair_Bench_fix.EXMODZ) |
+| NoTechTreeRequirements | 1.0+1 | All | - | [NoTechTreeRequirements.patch.zip](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/NoTechTreeRequirements.patch.zip) |
+| olympus_ore_overhaul | 1.1+1 | All | - | [olympus_ore_overhaul.patch.zip](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/olympus_ore_overhaul.patch.zip) |
+| SpeederAce_fix | 1.01+1 | All | - | [SpeederAce_fix.patch.zip](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.patch.zip) |
+| TrueProgression_LevelCap313 | 1.0+1 | All | - | [TrueProgression_LevelCap313.patch.zip](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/TrueProgression_LevelCap313.patch.zip) |
 
 Mod index for tools (IMM / icarus-mod-cli): [modinfo.json](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/modinfo.json)
 
@@ -100,6 +106,78 @@ Full description and installation notes: [SalJam_Repair_Bench_fix.readme.md](htt
 3. **Apply the fix AFTER SalJam_Repair_Bench** (IMM import order, or place it after the base mod in an icarus-mod-cli pack).
 
 The fix is delta-only (no payload assets) and was only needed for content weeks 243-260. The Time Repair Bench and the mod's recipe set and electronics cost are unchanged.
+
+## NoTechTreeRequirements
+
+Removes level and mission requirements from the Tech Tree (original mod by **blackleet**), so any technology can be unlocked immediately. Patches are CrystalFerrai patch-set files only (no baked data): `/RequiredLevel` -> `0` and `/RequiredFlags` -> `[]` on `D_Talents` (186 rows) and `/RequiredLevel` -> `0` on 4 `D_TalentArchetypes` rows. The old mod's tree-layout `/Position` moves and `/Description` edit are deliberately not shipped.
+
+Full description and installation notes: [NoTechTreeRequirements.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/NoTechTreeRequirements.readme.md)
+
+### What it changes
+
+| Change | Table | Rows |
+| --- | --- | --- |
+| `/RequiredLevel` -> `0` and `/RequiredFlags` -> `[]` | `D_Talents` | 186 |
+| `/RequiredLevel` -> `0` | `D_TalentArchetypes` | 4 |
+
+### Install
+
+1. In **CrystalFerrai's Mod Manager**, import/enable `NoTechTreeRequirements.patch.zip`; or with IMC extract it and pass the folder as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+2. Works on every content week (`All`); no other mods required.
+
+## olympus_ore_overhaul (Lithium Uranium on Olympus)
+
+Adds lithium, ruby and uranium to Olympus caves (original mod by **IMC/TangoSixNine**). Patch-set container only (no baked data): adds ore voxel entries to the Arctic, Desert and Conifer cave regions and repoints the existing `Metal_Dense` voxel's `/ResourceType/RowName` to `Uranium_Raw`; normal iron is untouched.
+
+Full description and installation notes: [olympus_ore_overhaul.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/olympus_ore_overhaul.readme.md)
+
+### What it changes
+
+| Change | Table | Rows |
+| --- | --- | --- |
+| Adds `Metal_Dense`, `Lithium_Ore_Dense` and `Ruby_Ore_Dense` voxel entries to `Arctic_Caves_1`, `Desert_Caves_1` and `Conifer_Caves_1` | `D_VoxelDistributionRegion` | 3 |
+| Sets `Metal_Dense` `/ResourceType/RowName` to `Uranium_Raw` | `D_VoxelSetupData` | 1 |
+
+### Install
+
+1. In **CrystalFerrai's Mod Manager**, import/enable `olympus_ore_overhaul.patch.zip`; or with IMC extract it and pass the folder as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+2. Works on every content week (`All`); no other mods required.
+
+## SpeederAce_fix
+
+Doubles the default speed of the **Prototype Hoverframe Speeder** (original mod by **IMC, NenabyTesla, ZmallBang**, based on [Nexus mod 237](https://www.nexusmods.com/icarus/mods/237)). Patch-set container only (no baked data): sets `BaseMovementSpeed_+` to `500` on `Mount_SpeederBike` in `D_AIGrowth`.
+
+Full description and installation notes: [SpeederAce_fix.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.readme.md)
+
+### What it changes
+
+| Change | Table | Row |
+| --- | --- | --- |
+| Sets `BaseMovementSpeed_+` to `500` | `D_AIGrowth` | `Mount_SpeederBike` |
+
+### Install
+
+1. In **CrystalFerrai's Mod Manager**, import/enable `SpeederAce_fix.patch.zip`; or with IMC extract it and pass the folder as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+2. Apply after any other mod that edits `Mount_SpeederBike`. Works on every content week (`All`).
+
+## TrueProgression_LevelCap313
+
+Raises the level cap to 313 with continued XP scaling after 60, grants missed talent/solo points to characters already above the vanilla max, and raises mount/pet caps to 82 (original mod by **Deviol**). Patch-set container: one table `.patch` (no baked table data) plus the 8 cooked growth-curve asset pairs the base game does not ship.
+
+Full description and installation notes: [TrueProgression_LevelCap313.readme.md](https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/TrueProgression_LevelCap313.readme.md)
+
+### What it changes
+
+| Change | Table | Row |
+| --- | --- | --- |
+| `/MaxDisplayLevel` and `/MaxLevel` -> `313` | `D_CharacterGrowth` | `Player` |
+| Adds `/MaxDisplayLevel` and `/MaxLevel` = `82` | `D_CharacterGrowth` | `AI_Mounts` |
+| `/MaxDisplayLevel` and `/MaxLevel` -> `82` | `D_CharacterGrowth` | `AI_Pets` |
+
+### Install
+
+1. In **CrystalFerrai's Mod Manager**, import/enable `TrueProgression_LevelCap313.patch.zip`; or with IMC extract it and pass the folder as a mod operand (`imc "<folder>" --out pack.pak --deploy`).
+2. Works on every content week (`All`); no other mods required.
 
 ## License
 
