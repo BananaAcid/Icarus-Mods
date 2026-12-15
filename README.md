@@ -2,7 +2,11 @@
 
 Some Icarus game mods and mod fixes by **BananaAcid**. 
 
-The newer `.patch.zip` entries are CrystalFerrai patch-set containers (for **CrystalFerrai's Mod Manager** and **IMC / icarus-mod-cli** only). They contain no baked data and patch only what needs changing, so they keep working across game weeks without weekly updates.
+> [!IMPORTANT]
+> **The `.patch.zip` entries only work with CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).**
+> Import `*.patch.zip` directly as a mod zip in CrystalFerrai's Mod Manager, or extract it and pass the folder to IMC as a mod operand (`imc "<folder>" --out pack.pak --deploy`). They are patch-set containers, not `.pak`/`.EXMODZ` drop-ins.
+
+The newer `.patch.zip` entries are CrystalFerrai patch-set containers. They contain no baked data and patch only what needs changing, so they keep working across game weeks without weekly updates.
 
 ## Available mods
 

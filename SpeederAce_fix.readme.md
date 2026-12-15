@@ -1,5 +1,11 @@
 # SpeederAce_fix
 
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** This is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools.
+>
+> - **CrystalFerrai's Mod Manager:** import/enable `SpeederAce_fix.patch.zip` directly as a mod zip (`mod.info` + the `.patch` document); no `.pak` merge step is needed - the manager applies the patch to the current game data.
+> - **icarus-mod-cli (IMC):** extract the archive and pass the folder as a mod operand: `imc "path\to\SpeederAce_fix" --out pack.pak --deploy` (or list it alongside other mods in a merge; IMC reads the CrystalFerrai patch folder directly).
+
 Doubles the default speed of the **Prototype Hoverframe Speeder**, based on [Nexus mod 237](https://www.nexusmods.com/icarus/mods/237).
 
 - Mod file: `SpeederAce_fix.patch.zip`

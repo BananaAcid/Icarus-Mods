@@ -1,5 +1,11 @@
 # NoTechTreeRequirements
 
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** This is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools.
+>
+> - **CrystalFerrai's Mod Manager:** import/enable `NoTechTreeRequirements.patch.zip` directly as a mod zip (`mod.info` + the `.patch` documents); no `.pak` merge step is needed - the manager applies the patches to the current game data.
+> - **icarus-mod-cli (IMC):** extract the archive and pass the folder as a mod operand: `imc "path\to\NoTechTreeRequirements" --out pack.pak --deploy` (or list it alongside other mods in a merge; IMC reads the CrystalFerrai patch folder directly).
+
 Removes level and mission requirements from the Tech Tree, allowing you to unlock any technology immediately.
 
 - Mod file: `NoTechTreeRequirements.patch.zip`

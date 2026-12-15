@@ -1,5 +1,11 @@
 # TrueProgression_LevelCap313
 
+> [!IMPORTANT]
+> **Requires CrystalFerrai's Mod Manager or IMC (`icarus-mod-cli`).** This is a `.patch.zip` patch-set container, not a `.pak`/`.EXMODZ` drop-in, and only works with those two tools.
+>
+> - **CrystalFerrai's Mod Manager:** import/enable `TrueProgression_LevelCap313.patch.zip` directly as a mod zip (`mod.info` + the `.patch` document and payload files); no `.pak` merge step is needed - the manager applies the patch to the current game data and loads the payload assets.
+> - **icarus-mod-cli (IMC):** extract the archive and pass the folder as a mod operand: `imc "path\to\TrueProgression_LevelCap313" --out pack.pak --deploy` (or list it alongside other mods in a merge; IMC reads the CrystalFerrai patch folder directly).
+
 Max out talent and solo points without making it too easy. Required XP continues scaling after 60. Grants missed points to characters already above vanilla max level.
 
 - Mod file: `TrueProgression_LevelCap313.patch.zip`
